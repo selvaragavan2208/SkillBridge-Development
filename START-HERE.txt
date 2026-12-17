@@ -1,0 +1,17 @@
+SkillBridge | Team INNOVIBE | PSG iTech
+Development source, with a separate local database. Use Node.js 24 and npm.
+Open this folder in VS Code and run these commands in its terminal.
+
+npm ci
+npm run build
+npx wrangler d1 execute DB --local --config dist/server/wrangler.json --persist-to .wrangler/state --file drizzle/0000_omniscient_rictor.sql
+npm run dev
+
+Open the local URL printed by the terminal. Use Try student or Try faculty.
+Only run the database migration once for a fresh database. For later edits use npm run dev.
+If using Windows PowerShell with script restrictions use the Command Prompt terminal.
+
+Edit app/page.jsx for screens, app/globals.css for styling, shared.js for matching and resources, worker/api.js for backend logic and db/schema.ts for database structure.
+The database seeds sample accounts on first use. No live records are included.
+For a private local admin account use First-time admin setup and keep the recovery code.
+Keep this development instance private. Remove demo access and restrict admin setup before public use.
